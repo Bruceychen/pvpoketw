@@ -49,39 +49,6 @@
 		]
 	},
 	{
-		"title": "LAIC 2027 Cup (GBL)",
-		"cup": "laic2027gbl",
-		"cp": 1500,
-		"meta": "laic2027gbl",
-		"showCup": true,
-		"showFormat": true,
-		"showMeta": true,
-		"rules": [
-			"Pokemon must be at or below 1,500 CP to enter.",
-			"Fire-, Dark-, Steel-, and Fairy-type Pokémon are not eligible.",
-			"Legendary Pokémon, Mythical Pokémon, and Ultra Beasts are not eligible.",
-			"Mega-Evolved Pokémon are not eligible for the GO Battle League version of this Cup. However, Mega-Evolved Pokémon will be eligible for the Pokémon Latin America International Championships 2026 in-person competition.",
-			"Prohibited Pokemon: Altaria, Annihilape, Araquanid, Chansey, Clodsire, Corsola (Galarian), Dusclops, Furret, Jellicent, Kingdra, Medicham, Oranguru, Snorlax, Wobbuffet, Mega Sableye."
-		]
-	},
-	{
-		"title": "LAIC 2027 Championship Series Cup",
-		"cup": "laic2027",
-		"cp": 1500,
-		"meta": "laic2027",
-		"showCup": true,
-		"showFormat": true,
-		"showMeta": true,
-		"rules": [
-			"Pokemon must be at or below 1,500 CP to enter.",
-			"Allowed Types: All besides those explicitly prohibited.",
-			"Allowed Categories: Shadow Pokemon, Mega Evolution and Primal Reversion Pokemon. All Mega Evolution Pokémon are eligible even if they would otherwise be prohibited by a species, typing, or category.",
-			"Prohibited Types: Dark, Fairy, Fire, Steel.",
-			"Prohibited Categories: Legendary, Mythical, Ultra Beasts.",
-			"Prohibited Pokemon: Altaria, Annihilape, Araquanid, Chansey, Clodsire, Corsola (Galarian), Dusclops, Furret, Jellicent, Kingdra, Medicham, Oranguru, Snorlax, Wobbuffet, Mega Sableye."
-		]
-	},
-	{
 		"title": "Battle Frontier (Spectral)",
 		"cup": "spectral",
 		"cp": 1500,
@@ -104,15 +71,6 @@
 		"cup": "battlefrontiermaster",
 		"cp": 10000,
 		"meta": "battlefrontiermaster",
-		"showCup": true,
-		"showFormat": true,
-		"showMeta": true
-	},
-	{
-		"title": "Devon Trail Cup",
-		"cup": "trail",
-		"cp": 1500,
-		"meta": "trail",
 		"showCup": true,
 		"showFormat": true,
 		"showMeta": true

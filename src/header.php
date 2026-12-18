@@ -1,5 +1,5 @@
 <?php require_once 'modules/config.php';
-$SITE_VERSION = '1.40.8.8';
+$SITE_VERSION = '1.40.8.9';
 
 // This prevents caching on local testing
 if (strpos($WEB_ROOT, 'src') !== false) {
@@ -222,9 +222,9 @@ if(! isset($OG_IMAGE)){
 <body <?php if($_SETTINGS->colorblindMode == 1): ?>class="colorblind"<?php endif; ?>>
 
 	<?php  if(false): // Removing this but saving code for future use ?>
-		<?php if(strpos($_SERVER['REQUEST_URI'], 'memories') == false): ?>
+		<?php if(strpos($_SERVER['REQUEST_URI'], 'daydream-destinations') == false): ?>
 			<div class="header-ticker">
-				<a href="https://pvpoketw.com/memories/rankings/">Preview next season</a>
+				<a href="https://pvpoketw.com/daydream-destinations/rankings/">Preview next season</a>
 			</div>
 		<?php else: ?>
 			<div class="header-ticker old-version">

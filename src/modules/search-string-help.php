@@ -10,6 +10,10 @@
 		    <td>gfisk (<a class="nickname-list" href="#">英文暱稱列表<a>)</td>
 		</tr>
 		<tr>
+			<td><strong>寶可夢 ID</strong></td>
+			<td>sableye_mega</td>
+		</tr>
+		<tr>
 		    <td><strong>寶可夢屬性</strong></td>
 		    <td>water:水屬</td>
 		</tr>

@@ -20943,7 +20943,7 @@
     },
     {
         "dex": 384,
-        "speciesName": "Rayquaza (Mega)",
+        "speciesName": "烈空坐 Mega",
         "speciesId": "rayquaza_mega",
         "baseStats": {
             "atk": 377,
@@ -36072,7 +36072,7 @@
     },
     {
         "dex": 718,
-        "speciesName": "Zygarde (10% Forme)",
+        "speciesName": "基格爾德 10%",
         "speciesId": "zygarde_10",
         "baseStats": {
             "atk": 205,
@@ -36096,7 +36096,7 @@
     },
     {
         "dex": 718,
-        "speciesName": "Zygarde (50% Forme)",
+        "speciesName": "基格爾德 50%",
         "speciesId": "zygarde",
         "baseStats": {
             "atk": 203,
@@ -36119,7 +36119,7 @@
     },
     {
         "dex": 718,
-        "speciesName": "Zygarde (Complete Forme)",
+        "speciesName": "基格爾德 完全體",
         "speciesId": "zygarde_complete",
         "baseStats": {
             "atk": 184,

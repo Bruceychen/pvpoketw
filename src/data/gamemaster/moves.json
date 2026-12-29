@@ -333,7 +333,7 @@
     },
     {
         "moveId": "BLEAKWIND_STORM",
-        "name": "Bleakwind Storm",
+        "name": "枯葉風暴",
         "abbreviation": "BwS",
         "type": "flying",
         "power": 70,
@@ -3372,7 +3372,7 @@
     },
     {
         "moveId": "SANDSEAR_STORM",
-        "name": "Sandsear Storm",
+        "name": "熱沙風暴",
         "abbreviation": "SSt",
         "type": "ground",
         "power": 70,
@@ -3428,7 +3428,7 @@
     },
     {
         "moveId": "SCORCHING_SANDS",
-        "name": "Scorching Sands",
+        "name": "熱沙大地",
         "abbreviation": "ScS",
         "type": "ground",
         "power": 80,
@@ -3733,7 +3733,7 @@
     {
         "moveId": "SPACIAL_REND",
         "abbreviation": "SpR",
-        "name": "Spacial Rend",
+        "name": "亞空裂斬",
         "type": "dragon",
         "power": 95,
         "energy": 55,
@@ -3769,7 +3769,7 @@
     {
         "moveId": "SPIRIT_SHACKLE",
         "abbreviation": "SSh",
-        "name": "Spirit Shackle",
+        "name": "縫影",
         "type": "ghost",
         "power": 50,
         "energy": 40,
@@ -4131,7 +4131,7 @@
     },
     {
         "moveId": "TRAILBLAZE",
-        "name": "Trailblaze",
+        "name": "起草",
         "abbreviation": "TBl",
         "type": "grass",
         "power": 65,
@@ -4157,7 +4157,7 @@
     },
     {
         "moveId": "TRIPLE_AXEL",
-        "name": "Triple Axel",
+        "name": "三旋擊",
         "abbreviation": "TAx",
         "type": "ice",
         "power": 60,
@@ -4402,7 +4402,7 @@
     {
         "moveId": "WILDBOLT_STORM",
         "abbreviation": "WbS",
-        "name": "Wildbolt Storm",
+        "name": "鳴雷風暴",
         "type": "electric",
         "power": 70,
         "energy": 45,

@@ -1,5 +1,5 @@
 <?php require_once 'modules/config.php';
-$SITE_VERSION = '1.40.8.13.0.1';
+$SITE_VERSION = '1.40.8.13.0.2';
 
 // This prevents caching on local testing
 if (strpos($WEB_ROOT, 'src') !== false) {
@@ -7,7 +7,7 @@ if (strpos($WEB_ROOT, 'src') !== false) {
 }
 
 // Initialize settings object
-if(isset($_COOKIE['settings'])){
+if(isset($_COOKIE['settings']) && is_object(json_decode($_COOKIE['settings']))){
 	$_SETTINGS = json_decode($_COOKIE['settings']);
 
 	// Fill in missing settings with defaults

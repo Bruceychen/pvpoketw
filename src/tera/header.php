@@ -35,7 +35,7 @@ if(! isset($OG_IMAGE)){
 }
 
 // Initialize settings object
-if(isset($_COOKIE['settings'])){
+if(isset($_COOKIE['settings']) && is_object(json_decode($_COOKIE['settings']))){
 	$_SETTINGS = json_decode($_COOKIE['settings']);
 
 	// Fill in missing settings with defaults
